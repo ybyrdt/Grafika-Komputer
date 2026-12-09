@@ -1,11 +1,9 @@
-[readme_jam_pasir_2d.md](https://github.com/user-attachments/files/36105659/readme_jam_pasir_2d.md)
 # Animasi 2D: Jam Pasir (Hourglass)
 
 Proyek UTS Grafika Komputer – Python + Pygame
 
-- Nama: [Isi Nama Kamu]
-- NIM: [Isi NIM Kamu]
-- Dosen Pengampu: [Isi Nama Dosen Pengampu]
+- Nama: Raditya Naila Sahwa Fahrezzy
+- NIM: 2455201005
 
 [Tampilan animasi]
 *(Silakan ganti bagian ini dengan screenshot hasil program kamu, misalnya `Output-UTS GrafKom.png`)*
