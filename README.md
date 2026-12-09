@@ -6,7 +6,8 @@ Proyek UTS Grafika Komputer – Python + Pygame
 - NIM: 2455201005
 
 [Tampilan animasi]
-*(Silakan ganti bagian ini dengan screenshot hasil program kamu, misalnya `Output-UTS GrafKom.png`)*
+<img width="793" height="594" alt="image" src="https://github.com/user-attachments/assets/ef23c103-cfe3-4d37-ada6-072323f8e902" />
+
 
 ## Deskripsi dan Tujuan Animasi
 
